@@ -3,326 +3,283 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thomas Schrauwen — Hybrid Wet-Lab &amp; Computational Biologist</title>
-  <meta name="description" content="CV and research profile of Thomas Schrauwen: de novo protein design, high-throughput screening, mammalian cell engineering, and single-cell genomics." />
+  <title>Thomas Schrauwen</title>
+  <meta name="description" content="CV of Thomas Schrauwen — Hybrid Wet-Lab &amp; Computational Biologist." />
   <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #f7f8fa;
-      --text: #18181b;
-      --muted: #52525b;
-      --border: #e4e4e7;
-      --accent: #1d4ed8;
-      --accent-soft: #eff6ff;
-      --tag-bg: #f1f5f9;
-      --tag-text: #334155;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f1115;
-        --surface: #161a22;
-        --text: #f4f4f5;
-        --muted: #a1a1aa;
-        --border: #27272a;
-        --accent: #60a5fa;
-        --accent-soft: #172554;
-        --tag-bg: #1e293b;
-        --tag-text: #cbd5e1;
-      }
-    }
-
     * { box-sizing: border-box; }
 
     body {
       margin: 0;
+      background: #ffffff;
+      color: #111111;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+      font-size: 15px;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
-    .container {
-      max-width: 820px;
+    .page {
+      max-width: 720px;
       margin: 0 auto;
-      padding: 56px 24px 72px;
+      padding: 72px 24px 80px;
     }
 
     header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 28px;
-      margin-bottom: 36px;
-    }
-
-    .top-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
+      margin-bottom: 52px;
     }
 
     h1 {
       margin: 0 0 6px;
-      font-size: 2rem;
-      letter-spacing: -0.025em;
-      line-height: 1.15;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #111111;
     }
 
     .subtitle {
-      margin: 0 0 14px;
-      color: var(--muted);
-      font-size: 1.05rem;
+      margin: 0 0 18px;
+      color: #666666;
+      font-size: 15px;
     }
 
     .bio {
-      margin: 0;
-      max-width: 65ch;
-      font-size: 0.98rem;
+      margin: 0 0 22px;
+      color: #333333;
+      max-width: 62ch;
     }
 
-    .cta-row {
+    .links {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 18px;
-    }
-
-    .btn {
-      display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 8px 14px;
-      border-radius: 8px;
-      font-size: 0.88rem;
-      font-weight: 500;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .links a {
+      color: #111111;
       text-decoration: none;
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: var(--surface);
-      transition: border-color 0.15s, background 0.15s;
+      border-bottom: 1px solid #d4d4d4;
+      padding-bottom: 1px;
+      transition: border-color 0.15s;
     }
 
-    .btn:hover {
-      border-color: var(--accent);
+    .links a:hover {
+      border-bottom-color: #111111;
     }
 
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
+    .links a.primary {
+      background: #111111;
       color: #ffffff;
+      border-bottom: none;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 500;
     }
 
-    .btn-primary:hover {
-      opacity: 0.92;
+    .links a.primary:hover {
+      background: #333333;
     }
 
     .meta {
-      margin-top: 14px;
-      font-size: 0.88rem;
-      color: var(--muted);
+      margin: 18px 0 0;
+      font-size: 13px;
+      color: #777777;
     }
 
     section {
-      margin-bottom: 38px;
+      margin-top: 44px;
+      padding-top: 24px;
+      border-top: 1px solid #ededed;
     }
 
     h2 {
-      font-size: 0.82rem;
+      margin: 0 0 22px;
+      font-size: 11.5px;
+      font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin: 0 0 18px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
+      letter-spacing: 0.1em;
+      color: #888888;
     }
 
-    .item {
-      margin-bottom: 24px;
+    .entry {
+      margin-bottom: 28px;
     }
 
-    .item:last-child {
+    .entry:last-child {
       margin-bottom: 0;
     }
 
-    .item-head {
+    .row {
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
       align-items: baseline;
-      gap: 8px;
+      gap: 16px;
+      flex-wrap: wrap;
     }
 
-    .item-title {
+    .role {
       font-weight: 600;
-      font-size: 1.02rem;
+      font-size: 15px;
+      color: #111111;
     }
 
-    .item-date {
-      font-size: 0.86rem;
-      color: var(--muted);
+    .date {
+      font-size: 13px;
+      color: #888888;
       white-space: nowrap;
     }
 
-    .item-org {
-      font-size: 0.92rem;
-      color: var(--muted);
+    .org {
+      font-size: 14px;
+      color: #666666;
       margin: 2px 0 8px;
     }
 
     ul {
       margin: 6px 0 0;
-      padding-left: 18px;
+      padding-left: 17px;
+      color: #333333;
     }
 
     li {
-      margin-bottom: 6px;
-      font-size: 0.94rem;
+      margin-bottom: 5px;
+      font-size: 14.5px;
     }
 
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px 18px;
-      margin-bottom: 14px;
+    .pub {
+      font-size: 14.5px;
+      color: #333333;
+      margin: 0 0 12px;
     }
 
-    .card a {
-      color: var(--accent);
+    .pub:last-child {
+      margin-bottom: 0;
+    }
+
+    .pub a {
+      color: #111111;
       text-decoration: none;
+      border-bottom: 1px solid #d4d4d4;
     }
 
-    .card a:hover {
-      text-decoration: underline;
+    .pub a:hover {
+      border-bottom-color: #111111;
     }
 
-    .skills-grid {
+    .skill-row {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 14px;
+      grid-template-columns: 150px 1fr;
+      gap: 8px 20px;
+      margin-bottom: 12px;
+      font-size: 14px;
     }
 
-    .skill-group {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
+    .skill-row:last-child {
+      margin-bottom: 0;
     }
 
-    .skill-group h3 {
-      margin: 0 0 10px;
-      font-size: 0.88rem;
-      font-weight: 600;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .tag {
-      background: var(--tag-bg);
-      color: var(--tag-text);
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 0.78rem;
+    .skill-label {
+      color: #888888;
       font-weight: 500;
     }
 
+    .skill-list {
+      color: #333333;
+    }
+
     footer {
-      border-top: 1px solid var(--border);
-      padding-top: 18px;
-      font-size: 0.84rem;
-      color: var(--muted);
+      margin-top: 56px;
+      padding-top: 20px;
+      border-top: 1px solid #ededed;
+      font-size: 13px;
+      color: #888888;
       display: flex;
-      flex-wrap: wrap;
       justify-content: space-between;
+      flex-wrap: wrap;
       gap: 8px;
     }
 
+    @media (max-width: 560px) {
+      .page { padding: 44px 20px 60px; }
+      .skill-row { grid-template-columns: 1fr; gap: 2px; }
+    }
+
     @media print {
-      .container { padding: 20px 0; }
-      .cta-row { display: none; }
-      a { color: inherit; text-decoration: none; }
+      .page { padding: 16px 0; }
+      .links { display: none; }
     }
   </style>
 </head>
 <body>
-  <main class="container">
+  <main class="page">
     <header>
-      <div class="top-row">
-        <div>
-          <h1>Thomas Schrauwen</h1>
-          <p class="subtitle">Hybrid Wet-Lab &amp; Computational Biologist</p>
-        </div>
-      </div>
+      <h1>Thomas Schrauwen</h1>
+      <p class="subtitle">Hybrid Wet-Lab &amp; Computational Biologist</p>
       <p class="bio">
         Finishing my MSc in Molecular Genetics and Biotechnology at Leiden University (Dec 2026),
         combining <em>de novo</em> protein design and biophysical characterization at DTU Bioengineering
         with nearly four years in mammalian cell engineering and high-throughput screening at Meatable.
         Focused on connecting computational models to real-world experimental readouts.
       </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="cv.pdf" download>Download CV (PDF)</a>
-        <a class="btn" href="mailto:schrauwenthomas96@gmail.com">Email</a>
-        <a class="btn" href="https://github.com/TSchrauwen" target="_blank" rel="noopener">GitHub</a>
+      <div class="links">
+        <a class="primary" href="cv.pdf" download>Download CV (PDF)</a>
+        <a href="mailto:schrauwenthomas96@gmail.com">Email</a>
+        <a href="https://github.com/TSchrauwen" target="_blank" rel="noopener">GitHub</a>
       </div>
       <p class="meta">
-        Copenhagen, Denmark &middot; Belgian citizen (EU/EEA work-authorized) &middot; Available from 1 February 2027 &middot; Dutch (native), English (fluent), French (proficient)
+        Copenhagen, Denmark &middot; Belgian citizen (EU/EEA) &middot; Available from 1 Feb 2027 &middot; Dutch, English, French
       </p>
     </header>
 
     <section>
       <h2>Experience</h2>
 
-      <div class="item">
-        <div class="item-head">
-          <span class="item-title">MSc Research Intern — De Novo Protein Design &amp; Characterization</span>
-          <span class="item-date">Mar 2026 – Present</span>
+      <div class="entry">
+        <div class="row">
+          <span class="role">MSc Research Intern — De Novo Protein Design</span>
+          <span class="date">Mar 2026 – Present</span>
         </div>
-        <div class="item-org">Digital Biotechnology Lab, DTU Bioengineering, Denmark</div>
+        <div class="org">Digital Biotechnology Lab, DTU Bioengineering, Denmark</div>
         <ul>
-          <li>Designed 60,000+ <em>de novo</em> nanobodies and binders on Slurm HPC clusters against intrinsically disordered peptides and class B GPCRs related to migraine using Germinal, RFdiffusion, ProteinMPNN, AbMPNN, IgLM, AlphaFold3, Chai-1, Protenix, ESMFold2, OpenDDE, BioEmu2, Rosetta, and PyMOL.</li>
-          <li>Selected 48 candidates via confidence metrics, off-target family cross-folding, and CDR3 diversity clustering; expressed them in <em>E. coli</em> periplasm using a suicide-gene Golden Gate plasmid and purified in 96-well C-tag format.</li>
-          <li>Characterized candidates with BLI, FIDA, and nanoDLS using Mantis and Echo liquid handling, and built a Python/Parquet/SQLite/DuckDB research app for standardized tracking and AI-agent analysis.</li>
+          <li>Designed 60,000+ <em>de novo</em> nanobodies and binders on Slurm HPC clusters against intrinsically disordered peptides and class B GPCRs related to migraine (Germinal, RFdiffusion, ProteinMPNN, AbMPNN, AlphaFold3, Chai-1, Protenix, ESMFold2, BioEmu2, Rosetta).</li>
+          <li>Selected 48 candidates via confidence metrics, off-target cross-folding, and CDR3 diversity clustering; expressed in <em>E. coli</em> periplasm with a suicide-gene Golden Gate plasmid and purified in 96-well C-tag format.</li>
+          <li>Ran BLI, FIDA, and nanoDLS using Mantis and Echo liquid handling, and built a Python/Parquet/SQLite/DuckDB app for standardized tracking and AI-agent analysis.</li>
         </ul>
       </div>
 
-      <div class="item">
-        <div class="item-head">
-          <span class="item-title">MSc Research Intern — Bioinformatics</span>
-          <span class="item-date">Jan 2025 – Jul 2025</span>
+      <div class="entry">
+        <div class="row">
+          <span class="role">MSc Research Intern — Bioinformatics</span>
+          <span class="date">Jan 2025 – Jul 2025</span>
         </div>
-        <div class="item-org">Institute of Biology Leiden, Netherlands</div>
+        <div class="org">Institute of Biology Leiden, Netherlands</div>
         <ul>
           <li>Analyzed single-cell RNA-seq data from glucocorticoid-treated zebrafish in R (Seurat, Monocle3), including batch integration across treatment conditions.</li>
           <li>Performed <em>in silico</em> protein-ligand docking simulations.</li>
         </ul>
       </div>
 
-      <div class="item">
-        <div class="item-head">
-          <span class="item-title">Assistant Scientist</span>
-          <span class="item-date">Mar 2023 – Nov 2025</span>
+      <div class="entry">
+        <div class="row">
+          <span class="role">Assistant Scientist</span>
+          <span class="date">Mar 2023 – Nov 2025</span>
         </div>
-        <div class="item-org">Meatable, Leiden, Netherlands</div>
+        <div class="org">Meatable, Leiden, Netherlands</div>
         <ul>
-          <li>Pitched and led a pilot-stage 96-well high-throughput screening platform for 3D stem cell aggregates in suspension (Eppendorf 96, ML growth tracking, 48-hour confocal differentiation readouts) and evaluated automation hardware for scaling.</li>
+          <li>Pitched and led a pilot-stage 96-well high-throughput screening platform for 3D stem cell aggregates (Eppendorf 96, ML growth tracking, 48-hour confocal differentiation readouts) and evaluated automation hardware for scaling.</li>
           <li>Screened culture media for lipid formation and analyzed 2D/3D cultures via confocal immunofluorescence microscopy (Imaris) and flow cytometry.</li>
         </ul>
       </div>
 
-      <div class="item">
-        <div class="item-head">
-          <span class="item-title">Research Technician / Cell Culture Technician</span>
-          <span class="item-date">Mar 2022 – Mar 2023</span>
+      <div class="entry">
+        <div class="row">
+          <span class="role">Research Technician / Cell Culture Technician</span>
+          <span class="date">Mar 2022 – Mar 2023</span>
         </div>
-        <div class="item-org">Meatable, Leiden, Netherlands</div>
+        <div class="org">Meatable, Leiden, Netherlands</div>
         <ul>
-          <li>Cultured porcine and bovine primary cells, iPSCs, and EpiSCs in 2D and 3D (shaker flasks, Ambr250 bioreactors); ran Gibson assembly, CRISPR/Cas9, and fibroblast/MSC reprogramming assays.</li>
+          <li>Cultured porcine and bovine primary cells, iPSCs, and EpiSCs in 2D and 3D (shaker flasks, Ambr250 bioreactors); ran Gibson assembly, CRISPR/Cas9, and reprogramming assays.</li>
           <li>Set up an automated stem-cell colony-picking robot and recommended halting rollout after benchmarking showed manual picking was faster and preserved higher cell quality.</li>
         </ul>
       </div>
@@ -330,90 +287,52 @@
 
     <section>
       <h2>Education</h2>
-      <div class="item">
-        <div class="item-head">
-          <span class="item-title">MSc, Molecular Genetics and Biotechnology</span>
-          <span class="item-date">Sep 2024 – Expected Dec 2026</span>
+      <div class="entry">
+        <div class="row">
+          <span class="role">MSc, Molecular Genetics and Biotechnology</span>
+          <span class="date">Sep 2024 – Dec 2026</span>
         </div>
-        <div class="item-org">Leiden University, Netherlands</div>
+        <div class="org">Leiden University, Netherlands</div>
       </div>
-      <div class="item">
-        <div class="item-head">
-          <span class="item-title">BSc, Chemistry (Biochemistry)</span>
-          <span class="item-date">Sep 2017 – Sep 2021</span>
+      <div class="entry">
+        <div class="row">
+          <span class="role">BSc, Chemistry (Biochemistry)</span>
+          <span class="date">Sep 2017 – Sep 2021</span>
         </div>
-        <div class="item-org">Artesis Plantijn University of Applied Sciences, Antwerp, Belgium</div>
+        <div class="org">Artesis Plantijn University of Applied Sciences, Antwerp, Belgium</div>
       </div>
     </section>
 
     <section>
       <h2>Publication &amp; Award</h2>
-      <div class="card">
-        <strong>Bronkhorst, H., Schrauwen, T., et al.</strong> (2026).
+      <p class="pub">
+        Bronkhorst, H., <strong>Schrauwen, T.</strong>, et al. (2026).
         <em>Inflammation-induced reprogramming of epidermal cells and leukocytes results in altered glucocorticoid responsiveness.</em>
         Disease Models &amp; Mechanisms.
         <a href="https://doi.org/10.1242/dmm.053146" target="_blank" rel="noopener">doi:10.1242/dmm.053146</a>
-      </div>
-      <div class="card">
-        <strong>RosettaCon Travel Grant</strong> (2026)
-      </div>
+      </p>
+      <p class="pub">RosettaCon Travel Grant (2026)</p>
     </section>
 
     <section>
       <h2>Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-group">
-          <h3>Computational &amp; Data</h3>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">R (Seurat, Monocle3)</span>
-            <span class="tag">Bash</span>
-            <span class="tag">Slurm</span>
-            <span class="tag">Git</span>
-            <span class="tag">SQLite</span>
-            <span class="tag">DuckDB</span>
-            <span class="tag">Parquet</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Protein Design</h3>
-          <div class="tags">
-            <span class="tag">Germinal</span>
-            <span class="tag">RFdiffusion</span>
-            <span class="tag">ProteinMPNN</span>
-            <span class="tag">AbMPNN</span>
-            <span class="tag">AlphaFold3</span>
-            <span class="tag">Chai-1</span>
-            <span class="tag">Protenix</span>
-            <span class="tag">ESMFold2</span>
-            <span class="tag">Rosetta</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Wet Lab &amp; Automation</h3>
-          <div class="tags">
-            <span class="tag">BLI</span>
-            <span class="tag">FIDA</span>
-            <span class="tag">nanoDLS</span>
-            <span class="tag">96-well C-tag</span>
-            <span class="tag">Mantis</span>
-            <span class="tag">Echo</span>
-            <span class="tag">Eppendorf 96</span>
-            <span class="tag">iPSC / 3D Culture</span>
-            <span class="tag">Confocal / Imaris</span>
-            <span class="tag">Flow Cytometry</span>
-            <span class="tag">Golden Gate</span>
-            <span class="tag">Gibson</span>
-            <span class="tag">CRISPR/Cas9</span>
-            <span class="tag">PCR / qPCR</span>
-          </div>
-        </div>
+      <div class="skill-row">
+        <span class="skill-label">Computational</span>
+        <span class="skill-list">Python, R (Seurat, Monocle3), Bash, Slurm, Git, SQLite, DuckDB, Parquet</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">Protein Design</span>
+        <span class="skill-list">Germinal, RFdiffusion, ProteinMPNN, AbMPNN, IgLM, AlphaFold3, Chai-1, Protenix, ESMFold2, OpenDDE, BioEmu2, Rosetta, PyMOL</span>
+      </div>
+      <div class="skill-row">
+        <span class="skill-label">Wet Lab &amp; HTS</span>
+        <span class="skill-list">BLI, FIDA, nanoDLS, 96-well C-tag purification, Mantis, Echo, Eppendorf 96, iPSC &amp; 3D culture, confocal microscopy (Imaris), flow cytometry, Golden Gate, Gibson, CRISPR/Cas9, PCR/qPCR</span>
       </div>
     </section>
 
     <footer>
-      <span>Thomas Schrauwen &middot; schrauwenthomas96@gmail.com</span>
-      <span>Updated December 2026</span>
+      <span>Thomas Schrauwen</span>
+      <span>schrauwenthomas96@gmail.com</span>
     </footer>
   </main>
 </body>
